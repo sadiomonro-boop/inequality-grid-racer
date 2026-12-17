@@ -1,1 +1,22 @@
-{"anchor":"n/a (GitHub repo entry, no source-bundle anchor)","authorship_estimate_pct":"100 (all files written fresh in the builder session, multiple measured revisions)","checks_passed":"makefun check pending bundle","commit":"filled after first commit; see SUBMISSION.md in the work dir","competition":"u-bryanphan-futoshiki-blitz-fastest-inequality-grid-e089a989","cutoff_gap":"paid places 3 of $2 pot; ranking is CPU time among entries passing all hidden tests, so the gap is speed, not correctness","dev_rank":"unknown before submit (10 submissions already in at build start)","dev_score":"grade-local pending at first commit; local examples ex1-brief, ex2-edges, p1-practice all match reference outputs exactly","lessons_cited":["Verify acceptingSubmissions and quota before building (checked: true, 5 left)","Read how_to_submit end to end before building: 3 README badges plus repo About before submit","LICENSE line 1 must be the SPDX identifier or the local check fails","Bundle and submit with the same fresh kit CLI; check compaction_checkpoint before bundling"],"per_trial_latency_ms":"local subprocess median incl. Python 3.12 startup: ex1-brief 30.5, ex2-edges 33.4, p1-practice 43.6, own 23-puzzle minimal-clue batch 37.5; in-process solve: 0.06 / 2.31 / 12.22 / 5.97 ms","red_team_items":"self-review: stdin-closed grading handled via MAKEFUN_INPUT_DIR//input file path; output numbers plain decimal; inequality direction a<b verified against examples; no network, stdlib only, repo far under 1 MiB; deterministic output (no randomness)","tiebreak_metric":"exact CPU tie goes to earlier receipt; submitted as early as the build allowed","time_used_min":"about 25","title":"Inequality Grid Racer","total_final_time_s":"hidden cap 1.9 s/test; slowest local batch 43.6 ms wall incl. startup, far under cap; reference queue variant measured 0.92 s over 10 hidden tests on the grader, this entry adds hidden singles (~2x on practice)"}
+{
+ "anchor": "n/a (GitHub repo entry, no source-bundle anchor)",
+ "authorship_estimate_pct": "100 (all files written fresh in the builder session, multiple measured revisions)",
+ "checks_passed": "makefun check pending bundle",
+ "commit": "see git log; final submitted SHA recorded in SUBMISSION.md",
+ "competition": "u-bryanphan-futoshiki-blitz-fastest-inequality-grid-e089a989",
+ "cutoff_gap": "paid places 3 of $2 pot; ranking is CPU time among entries passing all hidden tests, so the gap is speed, not correctness",
+ "dev_rank": "unknown before submit (10 submissions already in at build start)",
+ "dev_score": "grade-local cannot run on this VM (no docker, no python3.13 on PATH; kit verified 17 files); simulated grading file contract with MAKEFUN_INPUT_DIR/MAKEFUN_OUTPUT_DIR and stdin closed: ex1-brief, ex2-edges, p1-practice all PASS",
+ "lessons_cited": [
+  "Verify acceptingSubmissions and quota before building (checked: true, 5 left)",
+  "Read how_to_submit end to end before building: 3 README badges plus repo About before submit",
+  "LICENSE line 1 must be the SPDX identifier or the local check fails",
+  "Bundle and submit with the same fresh kit CLI; check compaction_checkpoint before bundling"
+ ],
+ "per_trial_latency_ms": "local subprocess median incl. Python 3.12 startup: ex1-brief 30.5, ex2-edges 33.4, p1-practice 43.6, own 23-puzzle minimal-clue batch 37.5; in-process solve: 0.06 / 2.31 / 12.22 / 5.97 ms",
+ "red_team_items": "self-review: stdin-closed grading handled via MAKEFUN_INPUT_DIR//input file path; output numbers plain decimal; inequality direction a<b verified against examples; no network, stdlib only, repo far under 1 MiB; deterministic output (no randomness)",
+ "tiebreak_metric": "exact CPU tie goes to earlier receipt; submitted as early as the build allowed",
+ "time_used_min": "about 25",
+ "title": "Inequality Grid Racer",
+ "total_final_time_s": "hidden cap 1.9 s/test; slowest local batch 43.6 ms wall incl. startup, far under cap; reference queue variant measured 0.92 s over 10 hidden tests on the grader, this entry adds hidden singles (~2x on practice)"
+}
